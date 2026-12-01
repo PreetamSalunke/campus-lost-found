@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+dist-ssr/
+build/
+coverage/
+
+# Private credentials
+admin-credentials.txt
+*credentials*.txt
+*.pem
+*.key
+
+# Uploaded user files
+uploads/
+
+# Database backups
+dump/
+*.bson
+
+# Logs
+logs/
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.rar
